@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Bolt - Vector Grid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="rules-btn">How to Play</button>
+
+    <div id="mode-selection">
+        <h1>Tic Tac Toe Bolt</h1>
+        <button id="play-friend-btn" class="mode-btn">Play with Friend</button>
+        <button id="play-computer-btn" class="mode-btn">Play with Computer</button>
+    </div>
+
+    <div class="game-container" id="game-container">
+        <h1>Tic Tac Toe Bolt</h1>
+        <div id="status"></div>
+        <div class="board" id="board"></div>
+        <button id="main-menu-btn">Main Menu</button>
+    </div>
+
+    <div id="winner-message" class="modal">
+        <div class="winner-content">
+            <div id="winner-text"></div>
+            <button id="new-game-btn">Play Again</button>
+        </div>
+    </div>
+
+    <div id="rules-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>How to Play: Tic Tac Toe Bolt</h2>
+            <ul>
+                <li><strong>The Goal:</strong> Be the first to get 3 of your marks (X or O) in a row.</li>
+                <li><strong>The Limit:</strong> You can only have 3 of your marks on the board at a time.</li>
+                <li><strong>The "Bolt":</strong> When you place your 4th mark, your oldest one disappears.</li>
+                <li><strong>The Lock:</strong> You cannot place your mark on the exact spot where an opponent's piece just vanished.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
